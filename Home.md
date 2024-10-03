@@ -25,12 +25,6 @@ Tujuan utama EDA adalah untuk mendapatkan pemahaman yang mendalam tentang data s
 
 5. Identifikasi Pola dan Anomali: Mencari pola yang menarik, tren, atau nilai ekstrim yang tidak biasa.
 
-**Manfaat EDA:**
-
-* Memahami Data: Mendapatkan gambaran yang jelas tentang data.
-* Menemukan Pola: Mengidentifikasi pola yang berguna untuk analisis lebih lanjut.
-* Memperbaiki Kualitas Data: Mengidentifikasi dan memperbaiki kesalahan dalam data.
-
 # Langkah-langkah EDA
 
 **1. Load Data**
@@ -38,5 +32,14 @@ Tujuan utama EDA adalah untuk mendapatkan pemahaman yang mendalam tentang data s
 Menampilkan data, disini menggunakan data spotify yang paling banyak diputar
 
 **2. Basic information about the dataset**
+![Screenshot 2024-10-03 203552](https://github.com/user-attachments/assets/2db172e8-162c-415a-a19d-492126ee5e5a)
+fungsi data.head() untuk menampilkan bagian 5 data teratas 
+
+![image](https://github.com/user-attachments/assets/66e1494d-93d5-48b2-ba04-fced4a5dac4a)
+fungsi data.tail() untuk menampilkan bagian 5 data terbawah
+
+**3. Cek nilai duplikat, nilai unik**
+![Screenshot 2024-10-03 204542](https://github.com/user-attachments/assets/e9ef304e-7ac3-4e76-81b7-dc7d143231c9)
+Mengecek nilai duplikat
         
 
