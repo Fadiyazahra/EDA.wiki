@@ -66,8 +66,7 @@ Filter data berdasarkan Key A pada data spotify
 ![image](https://github.com/user-attachments/assets/435b58af-b601-4c2d-9cec-7ab4b395b7c5)
 
 **10. Correlation**
-![image](https://github.com/user-attachments/assets/e9e71221-c711-4dd5-981f-18d6cd366a96)
-Korelasi antar variabel numerik, semakin warna korelasi pekat semakin 
+![Screenshot 2024-10-03 231408](https://github.com/user-attachments/assets/8eb39a13-6709-4ed7-9a28-fd129d507956)
 
 
         
