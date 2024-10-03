@@ -41,5 +41,34 @@ fungsi data.tail() untuk menampilkan bagian 5 data terbawah
 **3. Cek nilai duplikat, nilai unik**
 ![Screenshot 2024-10-03 204542](https://github.com/user-attachments/assets/e9ef304e-7ac3-4e76-81b7-dc7d143231c9)
 Mengecek nilai duplikat
+
+![image](https://github.com/user-attachments/assets/6d78e849-6563-424d-8703-e189f126cff6)
+Nilai Unik
+
+**4. Visualisasikan jumlah nilai unik**
+![image](https://github.com/user-attachments/assets/8a2437db-7f95-41b5-a91e-4ca971231c9f)
+
+**5. Menemukan null values**
+![image](https://github.com/user-attachments/assets/fa3a2dc9-dccd-4bdf-99d1-b4b06ad1a314)
+
+**6. Replace semua null values**
+![image](https://github.com/user-attachments/assets/4bc0d845-91e0-4040-90ec-32074e8da57e)
+
+
+**7. Mengetahui tipe data dari dataset yang sedang diekplorasi untuk mempermudah proses**
+![image](https://github.com/user-attachments/assets/cd182b3e-0f67-43b6-9f34-9a809c1615d0)
+
+**8. Filter data**
+![image](https://github.com/user-attachments/assets/2c0fd47b-2dc2-40f3-ba6d-2c5acc4d8e6f)
+Filter data berdasarkan Key A pada data spotify
+
+**9. Create a box plot**
+![image](https://github.com/user-attachments/assets/435b58af-b601-4c2d-9cec-7ab4b395b7c5)
+
+**10. Correlation**
+![image](https://github.com/user-attachments/assets/e9e71221-c711-4dd5-981f-18d6cd366a96)
+Korelasi antar variabel numerik, semakin warna korelasi pekat semakin 
+
+
         
 
