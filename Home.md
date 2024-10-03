@@ -67,6 +67,11 @@ Filter data berdasarkan Key A pada data spotify
 
 **10. Correlation**
 ![Screenshot 2024-10-03 231408](https://github.com/user-attachments/assets/8eb39a13-6709-4ed7-9a28-fd129d507956)
+Warna yang lebih merah menunjukkan korelasi positif yang lebih kuat.
+Warna yang lebih biru menunjukkan korelasi negatif yang lebih kuat.
+Warna putih atau dekat putih menunjukkan tidak ada korelasi atau korelasi yang sangat lemah.
+Disini terlihat bahwa ada korelasi yang kuat antara variabel 'danceability' dan 'energy'. Ini menunjukkan bahwa lagu-lagu yang mudah untuk diajak menari cenderung memiliki energi yang tinggi. Selain itu, terdapat korelasi negatif yang signifikan antara 'acousticness' dan 'energy', yang mengindikasikan bahwa lagu akustik cenderung memiliki energi yang lebih rendah. Hasil ini sejalan dengan intuisi kita tentang karakteristik musik populer."
+
 
 
         
