@@ -1,3 +1,4 @@
+
 # Exploratory Data Analysis (EDA)
 
 **Exploratory Data Analysis** adalah proses untuk memahami data dengan menggunakan metode statistik, grafik, dan visualisasi data.
@@ -33,5 +34,9 @@ Tujuan utama EDA adalah untuk mendapatkan pemahaman yang mendalam tentang data s
 # Langkah-langkah EDA
 
 **1. Load Data**
+![Screenshot 2024-10-03 191242](https://github.com/user-attachments/assets/f394a736-86a8-42fe-8334-9a840211664d)
+Menampilkan data, disini menggunakan data spotify yang paling banyak diputar
+
+**2. Basic information about the dataset**
         
 
